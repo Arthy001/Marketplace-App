@@ -26,7 +26,7 @@ const SANITY_DATASET = process.env.SANITY_DATASET || process.env.NEXT_PUBLIC_SAN
 const SANITY_API_TOKEN = process.env.SANITY_API_TOKEN;
 const AUTO_PUBLISH = (process.env.AUTO_PUBLISH ?? 'true').toLowerCase() !== 'false';
 const CLOUDFLARE_DEPLOY_HOOK_URL = process.env.CLOUDFLARE_DEPLOY_HOOK_URL;
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 
 function assertEnv() {
   const missing = [];
