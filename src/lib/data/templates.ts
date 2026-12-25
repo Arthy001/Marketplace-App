@@ -24,11 +24,11 @@ export const TEMPLATES_DATA: Template[] = [
     rating: 5.0,
     reviewsCount: 19,
     salesCount: 12,
-    thumbnail: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
+    thumbnail: '/images/demos/erp-dashboard.png',
     gallery: [
+      '/images/demos/erp-dashboard.png',
       'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1200&q=80'
+      'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80'
     ],
     demoUrl: 'https://erp.primenexttech.solutions',
     keyFeatures: [
@@ -96,8 +96,9 @@ export const TEMPLATES_DATA: Template[] = [
     rating: 4.98,
     reviewsCount: 38,
     salesCount: 42,
-    thumbnail: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80',
+    thumbnail: '/images/demos/car2hand-home.png',
     gallery: [
+      '/images/demos/car2hand-home.png',
       'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80',
       'https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1200&q=80',
       'https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1200&q=80',
@@ -168,8 +169,9 @@ export const TEMPLATES_DATA: Template[] = [
     rating: 4.95,
     reviewsCount: 14,
     salesCount: 8,
-    thumbnail: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
+    thumbnail: '/images/demos/house4sale-home.png',
     gallery: [
+      '/images/demos/house4sale-home.png',
       'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
       'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'
     ],
@@ -225,8 +227,9 @@ export const TEMPLATES_DATA: Template[] = [
     rating: 5.0,
     reviewsCount: 12,
     salesCount: 0,
-    thumbnail: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
+    thumbnail: '/images/demos/house4sale-home.png',
     gallery: [
+      '/images/demos/house4sale-home.png',
       'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
       'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'
     ],
