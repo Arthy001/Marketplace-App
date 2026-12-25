@@ -38,7 +38,9 @@ export const TEMPLATES_DATA: Template[] = [
       '📑 Complete Accounting Hub: งบดุล, งบทดลอง, กระแสเงินสด, ภาษีหัก ณ ที่จ่าย และใบกำกับภาษีเต็มรูป',
       '👥 HRM & Payroll: บันทึกเวลาทำงาน (Attendance), จัดการวันลา (Leaves) และระบบคำนวณเงินเดือนพนักงาน',
       '📊 Real-time Executive Dashboard: กราฟวิเคราะห์รายรับ-รายจ่าย สรุปกำไรขาดทุน (P&L) แบบเรียลไทม์',
-      '🔒 Enterprise Security & RBAC: กำหนดสิทธิ์การเข้าถึงเมนูตามตำแหน่งพนักงานอย่างละเอียด'
+      '🔒 Enterprise Security & RBAC: กำหนดสิทธิ์การเข้าถึงเมนูตามตำแหน่งพนักงานอย่างละเอียด',
+      '🛠️ Universal CRM & Field Service: ระบบติดตามโปรเจกต์ งานบริการภาคสนาม และตั๋วแจ้งซ่อมบำรุง (Maintenance Tickets)',
+      '📄 Corporate A4 Quotations: ระบบออกใบเสนอราคา A4 รองรับการตั้งค่าภาษีสาขาและโหมดพิมพ์ประหยัดหมึก'
     ],
     techStack: [
       { name: 'Next.js 15', category: 'Frontend', badgeColor: 'bg-black text-white' },
@@ -74,12 +76,12 @@ export const TEMPLATES_DATA: Template[] = [
   {
     id: 'car2hand',
     slug: 'car2hand',
-    title: 'Car2Hand - Used Car Marketplace & Automotive Sales Platform',
-    tagline: 'ระบบซื้อ-ขายและเช่ารถยนต์มือสองระดับพรีเมียม สไตล์ modern luxury พร้อม Supabase & Next.js 15',
-    description: 'เทมเพลตและซอร์สโค้ดระบบตลาดรถยนต์มือสองแบบครบวงจร มีระบบค้นหาและกรองละเอียด (EV, Sedan, SUV ฯลฯ), ระบบคำนวณสินเชื่อ/ค่างวดรถ, นัดหมายทดลองขับ, รองรับ 2 ภาษา TH/EN และแปลงสกุลเงินอัตโนมัติ',
-    detailedDescription: `Car2Hand เป็นแอปพลิเคชันเว็บระดับโปรดักชันที่พัฒนาด้วย Next.js 15 (App Router), TypeScript, Tailwind CSS และระบบฐานข้อมูล Supabase PostgreSQL เหมาะอย่างยิ่งสำหรับเต็นท์รถยนต์, ธุรกิจเช่ารถ, หรือสตาร์ตอัปที่ต้องการเปิดแพลตฟอร์มตลาดรถยนต์มือสองออนไลน์ในทันที
+    title: 'Car2Hand - Certified Used Car Showroom & Marketplace Platform',
+    tagline: 'ระบบเว็บไซต์โชว์รูมและเต็นท์รถมือสองระดับพรีเมียม พร้อมระบบจัดการหลังบ้าน (Backoffice) และสิทธิ์พนักงาน (RBAC)',
+    description: 'แพลตฟอร์มเว็บไซต์สำหรับเต็นท์รถมือสองและโชว์รูมรถยนต์ระดับพรีเมียม มีระบบสถานะรถยนต์ (พร้อมจำหน่าย/ติดจอง/ขายแล้ว), นัดหมายทดลองขับ, คำนวณค่างวดสินเชื่อ, ระบบหลังบ้านจัดการสต็อกพร้อมอัปโหลดรูปภาพ และระบบกำหนดสิทธิ์การทำงาน 3 ระดับ (Owner, Sales, Staff)',
+    detailedDescription: `Car2Hand เป็นระบบเว็บไซต์และแพลตฟอร์มโชว์รูมรถยนต์มือสองระดับโปรดักชัน พัฒนาด้วย Next.js 16 (App Router), TypeScript, Tailwind CSS และฐานข้อมูล PostgreSQL ผ่าน Prisma ORM v6 เต็มรูปแบบ พร้อมรันด้วย Docker Compose
 
-โครงสร้างโค้ดถูกออกแบบตามหลัก Clean Architecture พร้อมระบบ Fallback เป็น Mock Data คุณภาพสูง 28 คัน ทำให้สามารถรันและพรีวิวได้ทันทีแม้ยังไม่ได้เชื่อมต่อฐานข้อมูล หรือเชื่อมต่อ Supabase ได้ในเวลาเพียง 2 นาทีด้วยไฟล์ SQL schema & seed ที่เตรียมไว้ให้อย่างครบถ้วน`,
+จุดเด่นของระบบคือการออกแบบมาเพื่อการดำเนินธุรกิจเต็นท์รถยนต์อย่างแท้จริง มีระบบบริหารจัดการหลังบ้าน (/admin) ด้วยความปลอดภัยระดับ JWT Cookie แบ่งสิทธิ์การทำงานตามบทบาท (Owner บริหารข้อมูลสาขาและผู้ใช้, Sales จัดการนัดหมายและสถานะรถ, Staff จัดการสต็อกและอัปโหลดรูปภาพรถยนต์) รองรับการตั้งค่าข้อมูลโชว์รูมและปุ่มติดต่อด่วนแบบไดนามิก`,
     category: 'automotive',
     categoryLabel: 'Automotive & Rentals',
     priceStandardTHB: 4900,
@@ -89,8 +91,8 @@ export const TEMPLATES_DATA: Template[] = [
     status: 'available',
     isFeatured: true,
     isNew: true,
-    version: '1.2.0',
-    framework: 'Next.js 15 + React 19',
+    version: '2.0.0',
+    framework: 'Next.js 16 + Prisma ORM + PostgreSQL',
     rating: 4.98,
     reviewsCount: 38,
     salesCount: 42,
@@ -101,47 +103,106 @@ export const TEMPLATES_DATA: Template[] = [
       'https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1200&q=80',
       'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1200&q=80'
     ],
-    demoUrl: 'https://car2hand.arthy001.workers.dev',
+    demoUrl: 'https://car2hand.primenexttech.solutions/',
     githubUrl: 'https://github.com/Arthy001/car2hand',
     keyFeatures: [
-      '⚡ Next.js 15 App Router & Server Components ประสิทธิภาพสูง โหลดเร็วระดับเสี้ยววินาที',
-      '🌐 Bilingual Support (TH / EN) สลับภาษาได้ทันที พร้อมคำนวณเรทแปลงสกุลเงิน THB ⇄ USD อัตโนมัติ',
-      '🔋 Smart EV & Vehicle Filtering กรองรถยนต์ไฟฟ้า, Sedan, SUV, Luxury, Van และกรองตามช่วงราคา/ปี',
-      '💰 Financing & Loan Calculator เครื่องคำนวณค่างวดต่อเดือน คำนวณดอกเบี้ยและเงินดาวน์แบบเรียลไทม์',
-      '🚗 Test Drive & Booking Modal ระบบฟอร์มนัดหมายทดลองขับและส่งข้อมูลจอง',
-      '📄 Dedicated Vehicle Detail Page หน้ารายละเอียดรถพร้อมแกลเลอรีภาพและสเปกเครื่องยนต์',
-      '🗄️ Supabase PostgreSQL Ready พร้อมไฟล์ Schema และ Mock Data รถจริง 28 คัน',
-      '📱 100% Mobile Responsive สวยงามและใช้งานลื่นไหลบนทุกหน้าจอทั้งมือถือและเดสก์ท็อป'
+      '⚡ Next.js 16 App Router & Server Actions ประสิทธิภาพสูง โหลดเร็วระดับเสี้ยววินาที',
+      '🚦 3-Tier Car Status: ระบบสถานะรถยนต์ 3 ระดับ (Available พร้อมจำหน่าย / Reserved ติดจอง / Sold ขายแล้ว)',
+      '🛡️ Admin Panel & RBAC: ระบบหลังบ้านพร้อมสิทธิ์ 3 ระดับ (👑 Owner, 🚗 Sales, 🛠️ Staff) ผ่าน JWT HttpOnly Cookie',
+      '📸 Direct Image Upload: ระบบอัปโหลดรูปภาพรถยนต์ในตัว พร้อมตัวอย่างภาพ (Preview) ทันที',
+      '🏢 Dynamic Showroom Settings: เจ้าของเต็นท์ตั้งค่าชื่อ, เบอร์โทรด่วน, LINE Official และเวลาทำการได้เองแบบเรียลไทม์',
+      '💰 Financing & Loan Calculator: เครื่องคำนวณค่างวดต่อเดือน คำนวณดอกเบี้ยและเงินดาวน์แบบเรียลไทม์',
+      '🚗 Test Drive & Booking System: ระบบนัดหมายดูรถและทดลองขับ พร้อมแดชบอร์ดฝ่ายขายจัดการคิว',
+      '🔋 Smart EV & Vehicle Filtering: กรองตามประเภทตัวถัง (SUV, Sedan, EV, Coupe, Van), ระบบเกียร์, เชื้อเพลิง และช่วงราคา',
+      '🌐 Bilingual Support (TH / EN): รองรับ 2 ภาษา สลับภาษาไทยและอังกฤษได้ทันที'
     ],
     techStack: [
-      { name: 'Next.js 15', category: 'Frontend', badgeColor: 'bg-black text-white' },
+      { name: 'Next.js 16', category: 'Frontend', badgeColor: 'bg-black text-white' },
+      { name: 'TypeScript', category: 'Frontend', badgeColor: 'bg-blue-900/60 text-blue-300' },
+      { name: 'Tailwind CSS', category: 'Styling', badgeColor: 'bg-teal-900/60 text-teal-300' },
+      { name: 'Prisma ORM v6', category: 'Database', badgeColor: 'bg-indigo-900/60 text-indigo-300' },
+      { name: 'PostgreSQL 16', category: 'Database', badgeColor: 'bg-cyan-900/60 text-cyan-300' },
+      { name: 'JWT Auth (jose)', category: 'Auth', badgeColor: 'bg-amber-900/60 text-amber-300' },
+      { name: 'Docker Compose', category: 'Deployment', badgeColor: 'bg-sky-900/60 text-sky-300' }
+    ],
+    includedItems: [
+      'Full Clean Source Code (Next.js 16 App Router + TypeScript)',
+      'Complete Prisma Schema & Seed Script (28 Cars & 3 Roles Accounts)',
+      'Production Docker Compose Configuration',
+      'Admin Backoffice & Direct Upload System',
+      'Deployment Guide for VPS / Oracle Cloud / Self-Hosted'
+    ],
+    databaseSchemaInfo: [
+      'Prisma Model: Car (id, slug, brand, model, subModel, year, price, mileage, fuelType, transmission, bodyType, isEv, images, status, specs, features)',
+      'Prisma Model: Booking (id, carId, customerName, customerPhone, customerEmail, preferredDate, status, notes, createdAt)',
+      'Prisma Model: User (id, username, passwordHash, name, role: OWNER | SALES | STAFF, isActive)',
+      'Prisma Model: CompanySetting (id, companyName, phone, hotline, lineId, lineUrl, address, openHours)'
+    ],
+    requirements: [
+      'Node.js 18.x or higher (Recommended Node 20+ / Node 22)',
+      'PostgreSQL 14+ or Docker (for Docker Compose up -d)',
+      'Modern Browser with JavaScript enabled'
+    ],
+    lastUpdated: 'มีนาคม 2026'
+  },
+  {
+    id: 'house4sale',
+    slug: 'house4sale',
+    title: 'Housa (House4Sale) - Real Estate BYOS & Sanity CMS Platform',
+    tagline: 'แพลตฟอร์มซื้อขายอสังหาริมทรัพย์ บ้านมือสอง และคอนโด พร้อมระบบจัดการประกาศผ่าน Sanity CMS และ Google OAuth',
+    description: 'เทมเพลตเว็บไซต์อสังหาริมทรัพย์ยุคใหม่ (Bring Your Own Sanity) รองรับการลงประกาศขาย/เช่า แก้ไขและลบรายการด้วยระบบสมาชิก Google OAuth (NextAuth v5) พร้อมประสิทธิภาพระดับ Edge บน Cloudflare Workers',
+    detailedDescription: `Housa (House4Sale) เป็นแพลตฟอร์มซื้อขายอสังหาริมทรัพย์ระดับโปรดักชัน พัฒนาด้วย Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4 และ Sanity CMS รองรับการ Deploy บน Cloudflare Workers ผ่าน OpenNext
+
+ระบบมาพร้อมการยืนยันตัวตนด้วย Google OAuth (NextAuth v5) ช่วยให้ผู้ใช้งานหรือเอเจนต์สามารถจัดการประกาศอสังหาริมทรัพย์ของตนเอง (สร้าง, แก้ไข, ลบรายการ) ได้อย่างปลอดภัยและรวดเร็ว`,
+    category: 'real-estate',
+    categoryLabel: 'Real Estate & Properties',
+    priceStandardTHB: 5900,
+    priceStandardUSD: 179,
+    priceExtendedTHB: 14900,
+    priceExtendedUSD: 449,
+    status: 'available',
+    isFeatured: true,
+    isNew: true,
+    version: '1.0.0',
+    framework: 'Next.js 16 + Sanity CMS + Cloudflare OpenNext',
+    rating: 4.95,
+    reviewsCount: 14,
+    salesCount: 8,
+    thumbnail: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
+    gallery: [
+      'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'
+    ],
+    demoUrl: 'https://house4sale.primenexttech.solutions/',
+    keyFeatures: [
+      '🏠 Real Estate Showcase & Filtering: หน้าแสดงรายการบ้านและอสังหาริมทรัพย์ พร้อมระบบค้นหาและกรองข้อมูล',
+      '🔐 Google OAuth (NextAuth v5): ระบบเข้าสู่ระบบด้วยบัญชี Google ที่ปลอดภัยและใช้งานง่าย',
+      '📝 Listing Management: ผู้ใช้งานสามารถเพิ่ม แก้ไข และลบประกาศอสังหาริมทรัพย์ของตนเองได้ทันที',
+      '⚡ Sanity CMS Integration (BYOS): จัดการข้อมูลประกาศ รูปภาพ และเนื้อหาแบบ Real-time ผ่าน Sanity Studio',
+      '☁️ Cloudflare Workers Ready: ปรับแต่งสำหรับการ Deploy บน Cloudflare Edge ด้วย @opennextjs/cloudflare'
+    ],
+    techStack: [
+      { name: 'Next.js 16', category: 'Frontend', badgeColor: 'bg-black text-white' },
       { name: 'React 19', category: 'Frontend', badgeColor: 'bg-cyan-900/60 text-cyan-300' },
       { name: 'TypeScript', category: 'Frontend', badgeColor: 'bg-blue-900/60 text-blue-300' },
       { name: 'Tailwind CSS v4', category: 'Styling', badgeColor: 'bg-teal-900/60 text-teal-300' },
-      { name: 'Supabase', category: 'Database', badgeColor: 'bg-emerald-900/60 text-emerald-300' },
-      { name: 'PostgreSQL', category: 'Database', badgeColor: 'bg-indigo-900/60 text-indigo-300' },
-      { name: 'Lucide Icons', category: 'Styling', badgeColor: 'bg-purple-900/60 text-purple-300' },
-      { name: 'Vercel Ready', category: 'Deployment', badgeColor: 'bg-zinc-800 text-zinc-200' },
+      { name: 'Sanity CMS', category: 'Database', badgeColor: 'bg-rose-900/60 text-rose-300' },
+      { name: 'NextAuth v5', category: 'Auth', badgeColor: 'bg-amber-900/60 text-amber-300' },
+      { name: 'Cloudflare OpenNext', category: 'Deployment', badgeColor: 'bg-orange-900/60 text-orange-300' }
     ],
     includedItems: [
-      'Full Source Code (TypeScript, Clean Modular Architecture)',
-      'Supabase Database Schema SQL & Seed Dataset (28 Realistic Cars)',
-      'Complete Bilingual Translation Modules (Thai & English)',
-      'Quick Setup & Deployment Guide (.md format)',
-      'Lifetime Free Minor Updates & Bug Fixes',
-      'Direct Support for Initial Deployment'
-    ],
-    databaseSchemaInfo: [
-      'Table: cars (id, title, brand, model, year, price_thb, price_usd, mileage, fuel_type, transmission, body_type, is_ev, images, status, specs)',
-      'Table: bookings / test_drives (id, car_id, customer_name, customer_phone, customer_email, preferred_date, status, created_at)',
-      'Table: inquiries (id, car_id, name, contact, message, status, created_at)'
+      'Full Clean Source Code (Next.js 16 App Router + TypeScript)',
+      'Sanity CMS Schema & Studio Configuration',
+      'NextAuth v5 Google OAuth Setup',
+      'Cloudflare OpenNext Deployment Configuration'
     ],
     requirements: [
-      'Node.js 18.x or higher (Recommended Node 20+)',
-      'npm, yarn, pnpm, or bun',
-      'Free Supabase account (or run offline with zero setup using built-in mock data)'
+      'Node.js 20+ / Node 22',
+      'Sanity.io Project (Free Tier Supported)',
+      'Google Cloud OAuth Credentials',
+      'Cloudflare Account (for Workers Deployment)'
     ],
-    lastUpdated: 'กันยายน 2026'
+    lastUpdated: 'มีนาคม 2026'
   },
   {
     id: 'estatesphere',

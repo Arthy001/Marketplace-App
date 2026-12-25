@@ -25,5 +25,5 @@ PRIME NEXT TECH & SOLUTIONS ให้บริการทั้งแอปพ�
 
 ## Optional
 
-- [Car2Hand Live Demo](https://car2hand.arthy001.workers.dev): ตัวอย่างหน้าเว็บระบบตลาดรถยนต์มือสองที่รันจริง
+- [Car2Hand Live Demo](https://car2hand.primenexttech.solutions/): ตัวอย่างหน้าเว็บระบบตลาดและโชว์รูมรถยนต์มือสองที่รันจริง พร้อมระบบหลังบ้านและจัดการสต็อก
 - [PrimeERP Live Demo](https://erp.primenexttech.solutions): ตัวอย่างระบบ ERP บริหารองค์กรทดลองใช้งาน
