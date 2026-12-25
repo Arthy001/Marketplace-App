@@ -23,6 +23,8 @@ export default function InquiryModal({
   const [notes, setNotes] = useState('');
   const [license, setLicense] = useState<'standard' | 'extended'>(selectedLicense);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const [copiedLine, setCopiedLine] = useState(false);
 
   if (!isOpen) return null;
@@ -33,9 +35,39 @@ export default function InquiryModal({
     setTimeout(() => setCopiedLine(false), 2000);
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitted(true);
+    setIsSubmitting(true);
+    setError(null);
+
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/primenext.ts@gmail.com', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          _subject: `[Marketplace Inquiry] ${selectedTemplate ? selectedTemplate.title : 'General'} (${license.toUpperCase()})`,
+          template: selectedTemplate ? selectedTemplate.title : 'Marketplace Apps Source Code',
+          license: license === 'standard' ? 'Standard (1 Project)' : 'Extended (Unlimited)',
+          name,
+          contact,
+          lineId: lineId || '-',
+          notes: notes || '-',
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error('Failed to send inquiry');
+      }
+
+      setIsSubmitted(true);
+    } catch {
+      setError('Unable to send inquiry right now. Please contact us via Line (@artydev) or email primenext.ts@gmail.com.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -178,12 +210,19 @@ export default function InquiryModal({
                 />
               </div>
 
+              {error && (
+                <p className="text-xs text-rose-600 dark:text-rose-400">
+                  {error}
+                </p>
+              )}
+
               <div className="pt-2">
                 <button
                   type="submit"
-                  className="w-full py-2.5 rounded-lg text-xs font-semibold bg-zinc-950 text-white hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-200 transition-all cursor-pointer shadow-xs"
+                  disabled={isSubmitting}
+                  className="w-full py-2.5 rounded-lg text-xs font-semibold bg-zinc-950 text-white hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-200 transition-all cursor-pointer shadow-xs disabled:opacity-50 disabled:cursor-not-allowed"
                 >
-                  Submit Inquiry
+                  {isSubmitting ? 'Sending...' : 'Submit Inquiry'}
                 </button>
               </div>
 
