@@ -79,3 +79,51 @@ export const FAQS_QUERY = groq`
     answer
   }
 `;
+
+export const ARTICLES_QUERY = groq`
+  *[_type == "article" && defined(slug.current)] | order(publishedAt desc, _createdAt desc) {
+    "id": _id,
+    "slug": slug.current,
+    title,
+    category,
+    excerpt,
+    readTime,
+    publishedAt,
+    "coverImage": coalesce(coverImage.asset->url, coverImageUrl),
+    authorName,
+    relatedTemplateSlug,
+    seoTitle,
+    seoDescription,
+    focusKeyword,
+    keywords,
+    directAnswer,
+    keyTakeaways,
+    faqs,
+    bodyMarkdown,
+    content
+  }
+`;
+
+export const ARTICLE_BY_SLUG_QUERY = groq`
+  *[_type == "article" && slug.current == $slug][0] {
+    "id": _id,
+    "slug": slug.current,
+    title,
+    category,
+    excerpt,
+    readTime,
+    publishedAt,
+    "coverImage": coalesce(coverImage.asset->url, coverImageUrl),
+    authorName,
+    relatedTemplateSlug,
+    seoTitle,
+    seoDescription,
+    focusKeyword,
+    keywords,
+    directAnswer,
+    keyTakeaways,
+    faqs,
+    bodyMarkdown,
+    content
+  }
+`;

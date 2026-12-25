@@ -1,6 +1,6 @@
 import React from 'react';
 import type { Metadata } from 'next';
-import { getTemplates } from '@/sanity/lib/fetch';
+import { getTemplates, getArticles } from '@/sanity/lib/fetch';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import HeroSection from '@/components/home/HeroSection';
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 };
 
 export default async function HomePage() {
-  const templates = await getTemplates();
+  const [templates, articles] = await Promise.all([getTemplates(), getArticles()]);
 
   return (
     <div className="min-h-screen flex flex-col bg-zinc-50 dark:bg-[#090a0f] text-zinc-900 dark:text-zinc-100 font-sans transition-colors">
@@ -50,7 +50,7 @@ export default async function HomePage() {
         <PricingSection />
 
         {/* Articles & Insights Section */}
-        <ArticlesSection />
+        <ArticlesSection articles={articles} />
 
         {/* About Us Section */}
         <AboutSection />

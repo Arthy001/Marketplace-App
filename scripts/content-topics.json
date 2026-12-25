@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "วิธีลดปัญหาสต็อกไม่ตรงในธุรกิจหลายสาขาด้วยระบบ Multi-Warehouse ERP",
+    "category": "Enterprise & ERP",
+    "focusKeyword": "ระบบจัดการสต็อกหลายสาขา",
+    "relatedTemplateSlug": "prime-erp-suite",
+    "coverImageUrl": "https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "topic": "เช็กลิสต์การเลือกเว็บไซต์โชว์รูมรถมือสองให้ติดหน้าแรก Google และปิดการขายไวขึ้น",
+    "category": "Case Study",
+    "focusKeyword": "ทำเว็บไซต์เต็นท์รถมือสอง",
+    "relatedTemplateSlug": "car2hand",
+    "coverImageUrl": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "topic": "แนวทางสร้างเว็บไซต์นายหน้าอสังหาริมทรัพย์ยุคใหม่ด้วย Sanity CMS และ Cloudflare Workers",
+    "category": "Tech Architecture",
+    "focusKeyword": "เว็บไซต์นายหน้าอสังหาริมทรัพย์",
+    "relatedTemplateSlug": "house4sale",
+    "coverImageUrl": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "topic": "ระบบ CRM & Field Service คืออะไร? ทำไมธุรกิจติดตั้งโซลาร์และงานบริการต้องมี",
+    "category": "Enterprise & ERP",
+    "focusKeyword": "ระบบ CRM และ Field Service",
+    "relatedTemplateSlug": "prime-erp-suite",
+    "coverImageUrl": "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "topic": "วิธีทำ AEO และ GEO ให้เว็บไซต์ธุรกิจติดคำตอบใน Google AI Overviews และ ChatGPT",
+    "category": "Tutorials",
+    "focusKeyword": "ทำ AEO และ GEO ให้ติด AI Search",
+    "relatedTemplateSlug": "prime-erp-suite",
+    "coverImageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "topic": "ทำไมเต็นท์รถมือสองควรมีระบบ RBAC แยกสิทธิ์ Owner, Sales และ Staff บนหน้าเว็บหลังบ้าน",
+    "category": "Case Study",
+    "focusKeyword": "ระบบหลังบ้านเต็นท์รถมือสอง",
+    "relatedTemplateSlug": "car2hand",
+    "coverImageUrl": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "topic": "ข้อดีของการใช้ระบบออกใบเสนอราคา A4 อัตโนมัติเชื่อมต่อกับสต็อกและบัญชีภาษี",
+    "category": "Enterprise & ERP",
+    "focusKeyword": "ระบบออกใบเสนอราคาออนไลน์",
+    "relatedTemplateSlug": "prime-erp-suite",
+    "coverImageUrl": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "topic": "BYOS (Bring Your Own Sanity) คืออะไร? ลดต้นทุนโฮสติ้งเว็บอสังหาฯ ได้อย่างไร",
+    "category": "Tech Architecture",
+    "focusKeyword": "Sanity CMS สำหรับเว็บอสังหา",
+    "relatedTemplateSlug": "house4sale",
+    "coverImageUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+  }
+]

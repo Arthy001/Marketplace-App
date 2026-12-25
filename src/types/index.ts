@@ -67,3 +67,34 @@ export interface InquiryFormData {
   licenseType: 'standard' | 'extended';
   notes?: string;
 }
+
+export interface ArticleFaq {
+  question: string;
+  answer: string;
+}
+
+export interface Article {
+  id: string;
+  slug: string;
+  title: string;
+  category: string;
+  excerpt: string;
+  readTime: string;
+  publishedAt: string;
+  coverImage?: string;
+  authorName?: string;
+  relatedTemplateSlug?: string;
+  seoTitle?: string;
+  seoDescription?: string;
+  focusKeyword?: string;
+  keywords?: string[];
+  directAnswer?: string;
+  keyTakeaways?: string[];
+  faqs?: ArticleFaq[];
+  bodyMarkdown?: string;
+  content?: Array<{
+    _type: string;
+    style?: string;
+    children?: Array<{ text?: string }>;
+  }>;
+}
