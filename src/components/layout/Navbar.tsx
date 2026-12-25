@@ -74,7 +74,7 @@ export default function Navbar({ onOpenInquiry }: NavbarProps) {
             <Link href="/#solutions" className="hover:text-zinc-950 dark:hover:text-white transition-colors">
               โซลูชันองค์กร
             </Link>
-            <Link href="/#articles" className="hover:text-zinc-950 dark:hover:text-white transition-colors">
+            <Link href="/articles" className="hover:text-zinc-950 dark:hover:text-white transition-colors">
               บทความ
             </Link>
             <Link href="/#about" className="hover:text-zinc-950 dark:hover:text-white transition-colors">
