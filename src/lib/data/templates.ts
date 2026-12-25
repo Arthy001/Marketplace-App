@@ -27,8 +27,7 @@ export const TEMPLATES_DATA: Template[] = [
     thumbnail: '/images/demos/erp-dashboard.png',
     gallery: [
       '/images/demos/erp-dashboard.png',
-      'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80'
+      '/images/demos/erp-pos.png'
     ],
     demoUrl: 'https://erp.primenexttech.solutions',
     keyFeatures: [
@@ -99,10 +98,7 @@ export const TEMPLATES_DATA: Template[] = [
     thumbnail: '/images/demos/car2hand-home.png',
     gallery: [
       '/images/demos/car2hand-home.png',
-      'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1200&q=80'
+      '/images/demos/car2hand-detail.png'
     ],
     demoUrl: 'https://car2hand.primenexttech.solutions/',
     githubUrl: 'https://github.com/Arthy001/car2hand',
@@ -172,8 +168,7 @@ export const TEMPLATES_DATA: Template[] = [
     thumbnail: '/images/demos/house4sale-home.png',
     gallery: [
       '/images/demos/house4sale-home.png',
-      'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'
+      '/images/demos/house4sale-modal.png'
     ],
     demoUrl: 'https://house4sale.primenexttech.solutions/',
     keyFeatures: [
@@ -230,8 +225,7 @@ export const TEMPLATES_DATA: Template[] = [
     thumbnail: '/images/demos/house4sale-home.png',
     gallery: [
       '/images/demos/house4sale-home.png',
-      'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'
+      '/images/demos/house4sale-modal.png'
     ],
     keyFeatures: [
       '🗺️ Interactive Property Map Integration ปักหมุดแผนที่และสิ่งอำนวยความสะดวกใกล้เคียง',
